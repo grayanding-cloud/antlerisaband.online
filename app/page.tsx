@@ -11,7 +11,7 @@ type Show = {
 };
 
 const shows: Show[] = [
-  // { venue: "Dave's", date: "Nov 8", doors: "Doors at 8", link: "https://www.google.com" },
+   { venue: "Reeds Local", date: "Jan 14th", doors: "Doors at 8", link: "https://www.instagram.com/p/DgnTlO6kS0U/" },
   // { venue: "Empty Bottle", date: "Nov 12", doors: "Doors at 8:30", link: "https://www.bing.com" },
 ];
 export default function Home() {
